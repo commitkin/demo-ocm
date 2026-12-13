@@ -1,0 +1,12 @@
+Independent local control with the candidate ZIP and OCM source fix
+Producer commitkin/demo-pflag 4b9eac95789111bc97c8584202c302bac88ff3b6 (spf13/pflag 6fcfbc9910e1)
+Consumer sources as tested at 972afb7b65d97cf610437d816e766de8f15f8aa7 with only evidence/ocm.patch applied
+Only api/utils/cobrautils/groups/flagusages.go changed. No module or template changes.
+Go suite from Commitkin 0c9b278c276def1ceb228313ce885b7ba9230d72
+golang:1.27.5-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f
+go test -v ./api/utils/cobrautils/groups
+
+go version go1.27.5 linux/amd64
+COMMITKIN_PACKAGE {"artifact":"bcff03e6361ed7d38d1ddfc62f4fb19f1a03dbec68db55c132ddcd2388c019ad","dependencies":"af0acff61fd4ead16060c798967e16fcf460dddcb08cdecfc6f514cc42df4f57","installed":"bcff03e6361ed7d38d1ddfc62f4fb19f1a03dbec68db55c132ddcd2388c019ad","selected_version":"v1.0.10"}
+COMMITKIN_TEST_START
+COMMITKIN_RESULTS {"Passed":1,"Failures":null}

@@ -1,0 +1,11 @@
+--- a/api/utils/cobrautils/groups/flagusages.go
++++ b/api/utils/cobrautils/groups/flagusages.go
+@@ -65,7 +65,7 @@
+ 			continue
+ 		}
+ 
+-		name := line[i+2 : i+strings.Index(line[i:], " ")]
++		name := line[i+2 : i+strings.IndexAny(line[i:], " [")]
+ 		flag := f.Lookup(name)
+ 		groups := []string{""}
+ 		if flag.Annotations != nil {

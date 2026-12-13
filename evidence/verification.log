@@ -1,0 +1,16 @@
+GitHub Actions https://github.com/commitkin/demo-ocm/actions/runs/49169999621
+Consumer commitkin/demo-ocm 972afb7b65d97cf610437d816e766de8f15f8aa7
+Module github.com/spf13/pflag
+Command go test -v ./api/utils/cobrautils/groups
+Parent commitkin/demo-pflag 0d2610f0265d1a50297c8527272c4a5e539ac6f0
+
+Selected workflow lines follow. Section labels added for clarity.
+2026-12-13T22:04:14.8501590Z EXECUTION_ID: 01a2716f-3b6e-7980-a0c4-29973cf4f924
+2026-12-13T22:04:14.8606634Z COMMITKIN_GO_IMAGE: golang:1.27.5-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f
+2026-12-13T22:04:14.8617546Z COMMITKIN_BINARY_SHA256: 0accea92adf72b7af9e8e5aeb730fbad86e4e63132eae56aa07f83d7d604424b
+2026-12-13T22:04:27.4835633Z Digest: sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f
+
+Command verification
+2026-12-13T22:04:52.9389022Z COMMITKIN_PACKAGE {"artifact":"a8959aae4de375c98d387cfe351d88c5cdb7f55a4ce23d0eb541a1be2c69187a","dependencies":"af0acff61fd4ead16060c798967e16fcf460dddcb08cdecfc6f514cc42df4f57","installed":"a8959aae4de375c98d387cfe351d88c5cdb7f55a4ce23d0eb541a1be2c69187a","selected_version":"v1.0.10"}
+2026-12-13T22:04:52.9391209Z COMMITKIN_TEST_START
+2026-12-13T22:05:09.4098026Z COMMITKIN_RESULTS {"Passed":1,"Failures":null}

@@ -1,0 +1,33 @@
+package groups_test
+
+import (
+	. "github.com/onsi/ginkgo/v2"
+	. "github.com/onsi/gomega"
+
+	"github.com/spf13/pflag"
+
+	"ocm.software/ocm/api/utils/cobrautils/groups"
+)
+
+var _ = Describe("FlagUsages", func() {
+	var fs *pflag.FlagSet
+
+	BeforeEach(func() {
+		fs = pflag.NewFlagSet("test", pflag.ContinueOnError)
+		fs.StringP("date", "d", "", "the date to ask for (MM/DD)")
+		fs.BoolP("help", "h", false, "help for check")
+	})
+
+	It("keeps bool parse semantics after rendering", func() {
+		groups.FlagUsagesWrapped(fs, 0)
+
+		Expect(fs.Parse([]string{"-h"})).To(Succeed())
+		Expect(fs.Lookup("help").Value.String()).To(Equal("true"))
+
+		fs2 := pflag.NewFlagSet("test2", pflag.ContinueOnError)
+		fs2.Bool("help", false, "help")
+		groups.FlagUsagesWrapped(fs2, 0)
+		Expect(fs2.Parse([]string{"--help=false"})).To(Succeed())
+		Expect(fs2.Lookup("help").Value.String()).To(Equal("false"))
+	})
+})

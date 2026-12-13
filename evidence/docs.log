@@ -1,0 +1,68 @@
+demo
+go version go1.27.5 linux/amd64
+github.com/spf13/pflag v1.0.10
+=== RUN   TestPrintOptionGroups
+    docs_test.go:35: Raw usage:
+          -d, --date string   the date to ask for (MM/DD)
+          -h, --help          help for check
+    docs_test.go:38: ### Options
+        
+        ```text
+          -d, --date string   the date to ask for (MM/DD)
+          -h, --help          help for check
+        ```
+        
+        
+--- PASS: TestPrintOptionGroups (0.00s)
+PASS
+ok  	ocm.software/ocm/hack/generate-docs/cobradoc	0.066s
+released
+go version go1.27.5 linux/amd64
+github.com/spf13/pflag v1.1.0
+=== RUN   TestPrintOptionGroups
+    docs_test.go:35: Raw usage:
+          -d, --date string         the date to ask for (MM/DD)
+          -h, --help[=true|false]   help for check
+--- FAIL: TestPrintOptionGroups (0.00s)
+panic: runtime error: invalid memory address or nil pointer dereference [recovered, repanicked]
+[signal SIGSEGV: segmentation violation code=0x1 addr=0x90 pc=0x5ce081]
+
+goroutine 35 [running]:
+testing.tRunner.func1.2({0x855ff8, 0x8d6db0})
+	/usr/local/go/src/testing/testing.go:2125 +0x232
+testing.tRunner.func1()
+	/usr/local/go/src/testing/testing.go:2128 +0x329
+panic({0x855ff8?, 0x8d6db0?})
+	/usr/local/go/src/runtime/panic.go:859 +0x125
+ocm.software/ocm/api/utils/cobrautils/groups.DetermineGroups(0x1cab3f3bc5a0, 0x0)
+	/work/api/utils/cobrautils/groups/flagusages.go:71 +0x181
+ocm.software/ocm/api/utils/cobrautils/groups.GroupedFlagUsagesWrapped(0x1cab3f1e4f28?, 0x1cab3f434800?)
+	/work/api/utils/cobrautils/groups/flagusages.go:43 +0x1f
+ocm.software/ocm/hack/generate-docs/cobradoc.printOptionGroups(0x1cab3f37ff28, {0x624bc5?, 0x6242e9?}, 0x1cab3f3bc5a0)
+	/work/hack/generate-docs/cobradoc/docs_test.go:14 +0x98
+ocm.software/ocm/hack/generate-docs/cobradoc.TestPrintOptionGroups(0x1cab3f3da248)
+	/work/hack/generate-docs/cobradoc/docs_test.go:37 +0x16e
+testing.tRunner(0x1cab3f3da248, 0x88aa20)
+	/usr/local/go/src/testing/testing.go:2195 +0xea
+created by testing.(*T).Run in goroutine 1
+	/usr/local/go/src/testing/testing.go:2260 +0x4d4
+FAIL	ocm.software/ocm/hack/generate-docs/cobradoc	0.067s
+FAIL
+releasefixed
+go version go1.27.5 linux/amd64
+github.com/spf13/pflag v1.1.0
+=== RUN   TestPrintOptionGroups
+    docs_test.go:35: Raw usage:
+          -d, --date string         the date to ask for (MM/DD)
+          -h, --help[=true|false]   help for check
+    docs_test.go:38: ### Options
+        
+        ```text
+          -d, --date string   the date to ask for (MM/DD)
+          -h, --help          help for check
+        ```
+        
+        
+--- PASS: TestPrintOptionGroups (0.00s)
+PASS
+ok  	ocm.software/ocm/hack/generate-docs/cobradoc	0.075s

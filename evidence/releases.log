@@ -1,0 +1,68 @@
+demo
+go version go1.27.5 linux/amd64
+{
+	"Path": "github.com/spf13/pflag",
+	"Version": "v1.0.10",
+	"Time": "2025-09-02T06:08:29Z",
+	"Dir": "/cache/modules/github.com/spf13/pflag@v1.0.10",
+	"GoMod": "/cache/modules/cache/download/github.com/spf13/pflag/@v/v1.0.10.mod",
+	"GoVersion": "1.12",
+	"Sum": "h1:4EBh2KAYBwaONj6b2Ye1GiHfwjqyROoF4RwYO+vPwFk=",
+	"GoModSum": "h1:McXfInJRrz4CZXVZOBLb0bTZqETkiAhM9Iw0y3An2Bg="
+}
+=== RUN   TestBoolParseAfterRendering
+--- PASS: TestBoolParseAfterRendering (0.00s)
+PASS
+ok  	ocm.software/ocm/api/utils/cobrautils/groups	0.063s
+released
+go version go1.27.5 linux/amd64
+{
+	"Path": "github.com/spf13/pflag",
+	"Version": "v1.1.0",
+	"Time": "2026-10-29T22:26:56Z",
+	"Dir": "/cache/modules/github.com/spf13/pflag@v1.1.0",
+	"GoMod": "/cache/modules/cache/download/github.com/spf13/pflag/@v/v1.1.0.mod",
+	"GoVersion": "1.12",
+	"Sum": "h1:6W6MbVUrnMb8PEhjkqwsVLY7ryuzRfFHF4mQd7L94ag=",
+	"GoModSum": "h1:McXfInJRrz4CZXVZOBLb0bTZqETkiAhM9Iw0y3An2Bg="
+}
+=== RUN   TestBoolParseAfterRendering
+--- FAIL: TestBoolParseAfterRendering (0.00s)
+panic: runtime error: invalid memory address or nil pointer dereference [recovered, repanicked]
+[signal SIGSEGV: segmentation violation code=0x1 addr=0x90 pc=0x63e601]
+
+goroutine 35 [running]:
+testing.tRunner.func1.2({0x940fe0, 0x9ce4c0})
+	/usr/local/go/src/testing/testing.go:2125 +0x232
+testing.tRunner.func1()
+	/usr/local/go/src/testing/testing.go:2128 +0x329
+panic({0x940fe0?, 0x9ce4c0?})
+	/usr/local/go/src/runtime/panic.go:859 +0x125
+ocm.software/ocm/api/utils/cobrautils/groups.DetermineGroups(0x3cc2e22627e0, 0x0)
+	/work/api/utils/cobrautils/groups/flagusages.go:71 +0x181
+ocm.software/ocm/api/utils/cobrautils/groups.FlagUsagesWrapped(0x3cc2e22627e0?, 0x6a45fd?)
+	/work/api/utils/cobrautils/groups/flagusages.go:20 +0x1f
+ocm.software/ocm/api/utils/cobrautils/groups_test.TestBoolParseAfterRendering(0x3cc2e22646c8?)
+	/work/api/utils/cobrautils/groups/flagusages_test.go:19 +0xfe
+testing.tRunner(0x3cc2e22646c8, 0x97cbe0)
+	/usr/local/go/src/testing/testing.go:2195 +0xea
+created by testing.(*T).Run in goroutine 1
+	/usr/local/go/src/testing/testing.go:2260 +0x4d4
+FAIL	ocm.software/ocm/api/utils/cobrautils/groups	0.065s
+FAIL
+releasefixed
+go version go1.27.5 linux/amd64
+{
+	"Path": "github.com/spf13/pflag",
+	"Version": "v1.1.0",
+	"Time": "2026-10-29T22:26:56Z",
+	"Dir": "/cache/modules/github.com/spf13/pflag@v1.1.0",
+	"GoMod": "/cache/modules/cache/download/github.com/spf13/pflag/@v/v1.1.0.mod",
+	"GoVersion": "1.12",
+	"Sum": "h1:6W6MbVUrnMb8PEhjkqwsVLY7ryuzRfFHF4mQd7L94ag=",
+	"GoModSum": "h1:McXfInJRrz4CZXVZOBLb0bTZqETkiAhM9Iw0y3An2Bg="
+}
+=== RUN   TestBoolParseAfterRendering
+--- PASS: TestBoolParseAfterRendering (0.00s)
+PASS
+ok  	ocm.software/ocm/api/utils/cobrautils/groups	0.066s

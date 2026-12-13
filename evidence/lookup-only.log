@@ -1,0 +1,4 @@
+go version go1.27.5 linux/amd64
+COMMITKIN_PACKAGE {"artifact":"bcff03e6361ed7d38d1ddfc62f4fb19f1a03dbec68db55c132ddcd2388c019ad","dependencies":"af0acff61fd4ead16060c798967e16fcf460dddcb08cdecfc6f514cc42df4f57","installed":"bcff03e6361ed7d38d1ddfc62f4fb19f1a03dbec68db55c132ddcd2388c019ad","selected_version":"v1.0.10"}
+COMMITKIN_TEST_START
+COMMITKIN_RESULTS {"Passed":1,"Failures":null}

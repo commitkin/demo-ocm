@@ -1,0 +1,32 @@
+GitHub Actions https://github.com/commitkin/demo-ocm/actions/runs/49170159066
+Consumer commitkin/demo-ocm 972afb7b65d97cf610437d816e766de8f15f8aa7
+Module github.com/spf13/pflag
+Command go test -v ./api/utils/cobrautils/groups
+Parent commitkin/demo-pflag 0d2610f0265d1a50297c8527272c4a5e539ac6f0
+PR https://github.com/commitkin/demo-pflag/pull/1
+Check https://github.com/commitkin/demo-pflag/pull/1/checks?check_run_id=151258828069
+GitHub App commitkin (2043789)
+Head 4b9eac95789111bc97c8584202c302bac88ff3b6
+Proposed merge 17aaa107bd2c237bb081e11ade2fc9e08104890d
+Merge tree equals head tree 365cdc702f831bfb90e269f3a45b622c54e4988f
+
+Selected workflow lines follow. Section labels added for clarity.
+2026-12-13T22:05:35.6761063Z EXECUTION_ID: 01a27170-7e5a-7248-9acb-4f512932bdc8
+2026-12-13T22:05:35.6868541Z COMMITKIN_GO_IMAGE: golang:1.27.5-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f
+2026-12-13T22:05:35.6877990Z COMMITKIN_BINARY_SHA256: 0accea92adf72b7af9e8e5aeb730fbad86e4e63132eae56aa07f83d7d604424b
+2026-12-13T22:05:50.6915999Z Digest: sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f
+
+Base
+2026-12-13T22:06:16.4724648Z COMMITKIN_PACKAGE {"artifact":"a8959aae4de375c98d387cfe351d88c5cdb7f55a4ce23d0eb541a1be2c69187a","dependencies":"af0acff61fd4ead16060c798967e16fcf460dddcb08cdecfc6f514cc42df4f57","installed":"a8959aae4de375c98d387cfe351d88c5cdb7f55a4ce23d0eb541a1be2c69187a","selected_version":"v1.0.10"}
+2026-12-13T22:06:16.4726702Z COMMITKIN_TEST_START
+2026-12-13T22:06:32.1994334Z COMMITKIN_RESULTS {"Passed":1,"Failures":null}
+
+Proposed merge
+2026-12-13T22:06:34.9811716Z COMMITKIN_PACKAGE {"artifact":"bcff03e6361ed7d38d1ddfc62f4fb19f1a03dbec68db55c132ddcd2388c019ad","dependencies":"af0acff61fd4ead16060c798967e16fcf460dddcb08cdecfc6f514cc42df4f57","installed":"bcff03e6361ed7d38d1ddfc62f4fb19f1a03dbec68db55c132ddcd2388c019ad","selected_version":"v1.0.10"}
+2026-12-13T22:06:34.9813507Z COMMITKIN_TEST_START
+2026-12-13T22:06:50.8092693Z COMMITKIN_RESULTS {"Passed":0,"Failures":["ocm.software/ocm/api/utils/cobrautils/groups TestBoolParseAfterRendering panic: runtime error: invalid memory address or nil pointer dereference [recovered, repanicked] [signal SIGSEGV: segmentation violation code=0x? addr=0x? pc=0x?] goroutine [running]: testing.tRunner.func1.2({0x?, 0x?}) /usr/local/go/src/testing/testing.go:2125 +0x? testing.tRunner.func1() /usr/local/go/src/testing/testing.go:2128 +0x? panic({0x?, 0x?}) /usr/local/go/src/runtime/panic.go:859 +0x? ocm.software/ocm/api/utils/cobrautils/groups.DetermineGroups(0x?, 0x?) /work/api/utils/cobrautils/groups/flagusages.go:71 +0x? ocm.software/ocm/api/utils/cobrautils/groups.FlagUsagesWrapped(0x?, 0x?) /work/api/utils/cobrautils/groups/flagusages.go:20 +0x? ocm.software/ocm/api/utils/cobrautils/groups_test.TestBoolParseAfterRendering(0x?) /work/api/utils/cobrautils/groups/flagusages_test.go:19 +0x? testing.tRunner(0x?, 0x?) /usr/local/go/src/testing/testing.go:2195 +0x? created by testing.(*T).Run in goroutine /usr/local/go/src/testing/testing.go:2260 +0x?"]}
+
+Proposed merge retry
+2026-12-13T22:06:53.3586587Z COMMITKIN_PACKAGE {"artifact":"bcff03e6361ed7d38d1ddfc62f4fb19f1a03dbec68db55c132ddcd2388c019ad","dependencies":"af0acff61fd4ead16060c798967e16fcf460dddcb08cdecfc6f514cc42df4f57","installed":"bcff03e6361ed7d38d1ddfc62f4fb19f1a03dbec68db55c132ddcd2388c019ad","selected_version":"v1.0.10"}
+2026-12-13T22:06:53.3588563Z COMMITKIN_TEST_START
+2026-12-13T22:07:09.2555752Z COMMITKIN_RESULTS {"Passed":0,"Failures":["ocm.software/ocm/api/utils/cobrautils/groups TestBoolParseAfterRendering panic: runtime error: invalid memory address or nil pointer dereference [recovered, repanicked] [signal SIGSEGV: segmentation violation code=0x? addr=0x? pc=0x?] goroutine [running]: testing.tRunner.func1.2({0x?, 0x?}) /usr/local/go/src/testing/testing.go:2125 +0x? testing.tRunner.func1() /usr/local/go/src/testing/testing.go:2128 +0x? panic({0x?, 0x?}) /usr/local/go/src/runtime/panic.go:859 +0x? ocm.software/ocm/api/utils/cobrautils/groups.DetermineGroups(0x?, 0x?) /work/api/utils/cobrautils/groups/flagusages.go:71 +0x? ocm.software/ocm/api/utils/cobrautils/groups.FlagUsagesWrapped(0x?, 0x?) /work/api/utils/cobrautils/groups/flagusages.go:20 +0x? ocm.software/ocm/api/utils/cobrautils/groups_test.TestBoolParseAfterRendering(0x?) /work/api/utils/cobrautils/groups/flagusages_test.go:19 +0x? testing.tRunner(0x?, 0x?) /usr/local/go/src/testing/testing.go:2195 +0x? created by testing.(*T).Run in goroutine /usr/local/go/src/testing/testing.go:2260 +0x?"]}
